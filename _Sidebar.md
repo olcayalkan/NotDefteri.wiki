@@ -1,0 +1,8 @@
+- [Home](Home)
+- [Installation](Installation)
+- [Usage](Usage)
+- [Keyboard Shortcuts](Keyboard-Shortcuts)
+- [Files](Files)
+- [Troubleshooting](Troubleshooting)
+- [Architecture](Architecture)
+- [Development](Development)
